@@ -1,0 +1,246 @@
+{
+	"nav": {
+		"home": "Home",
+		"about": "About",
+		"projects": "Projects",
+		"contact": "Contact",
+		"blog": "Blog",
+		"resume": "Resume"
+	},
+	"hero": {
+		"greeting": "Hello, I'm",
+		"name": "DevCraft Studio",
+		"roles": ["Web Apps", "Mobile Apps", "APIs", "Cloud Solutions", "UI Designs"],
+		"subtitle": "Full-Stack Developer & UI Designer",
+		"description": "I craft beautiful, performant digital experiences that bring ideas to life. From concept to deployment, I build software that makes a difference.",
+		"cta_work": "View My Work",
+		"cta_contact": "Get In Touch"
+	},
+	"about_brief": {
+		"title": "About Me",
+		"subtitle": "Passionate about creating exceptional digital experiences",
+		"description": "I'm a full-stack developer with a keen eye for design and a passion for building applications that are not only functional but delightful to use. With expertise spanning front-end, back-end, and cloud technologies, I deliver end-to-end solutions.",
+		"stats": {
+			"experience": "Years Experience",
+			"projects": "Projects Completed",
+			"clients": "Happy Clients",
+			"technologies": "Technologies"
+		},
+		"learn_more": "Learn More About Me"
+	},
+	"services": {
+		"title": "What I Do",
+		"subtitle": "Transforming ideas into digital reality",
+		"items": {
+			"web": {
+				"title": "Web Development",
+				"description": "Modern, responsive web applications built with React, TypeScript, and cutting-edge frameworks."
+			},
+			"mobile": {
+				"title": "Mobile Apps",
+				"description": "Cross-platform mobile applications that deliver native-like performance and beautiful UX."
+			},
+			"design": {
+				"title": "UI/UX Design",
+				"description": "Intuitive, accessible interfaces designed with a user-first approach and pixel-perfect attention to detail."
+			},
+			"cloud": {
+				"title": "Cloud & DevOps",
+				"description": "Scalable cloud infrastructure on AWS and Azure with automated CI/CD pipelines."
+			},
+			"api": {
+				"title": "API Development",
+				"description": "RESTful and GraphQL APIs built for performance, security, and developer experience."
+			},
+			"ai": {
+				"title": "AI Integration",
+				"description": "Intelligent features powered by machine learning and natural language processing."
+			}
+		}
+	},
+	"projects": {
+		"title": "Featured Projects",
+		"subtitle": "A selection of my recent work",
+		"filters": {
+			"all": "All",
+			"web": "Web",
+			"mobile": "Mobile",
+			"design": "Design",
+			"api": "API"
+		},
+		"view_details": "View Details",
+		"view_all": "View All Projects",
+		"items": {
+			"ecommerce": {
+				"title": "E-Commerce Platform",
+				"description": "A full-stack e-commerce solution with real-time inventory, payment processing, and admin dashboard.",
+				"category": "web"
+			},
+			"fitness": {
+				"title": "Fitness Tracker App",
+				"description": "Cross-platform mobile app with workout tracking, nutrition logging, and social features.",
+				"category": "mobile"
+			},
+			"analytics": {
+				"title": "Analytics Dashboard",
+				"description": "Real-time data visualisation platform with interactive charts and custom report builder.",
+				"category": "web"
+			},
+			"banking": {
+				"title": "Banking API Suite",
+				"description": "Secure financial API ecosystem with OAuth2, rate limiting, and comprehensive documentation.",
+				"category": "api"
+			},
+			"travel": {
+				"title": "Travel Booking UI",
+				"description": "Award-winning travel booking interface with immersive imagery and seamless booking flow.",
+				"category": "design"
+			},
+			"saas": {
+				"title": "SaaS Management Tool",
+				"description": "Multi-tenant SaaS platform for project management with real-time collaboration.",
+				"category": "web"
+			}
+		}
+	},
+	"skills": {
+		"title": "Skills & Technologies",
+		"subtitle": "My technical toolkit",
+		"categories": {
+			"frontend": "Frontend",
+			"backend": "Backend",
+			"database": "Database",
+			"cloud": "Cloud & DevOps",
+			"tools": "Tools & Design"
+		}
+	},
+	"testimonials": {
+		"title": "What Clients Say",
+		"subtitle": "Trusted by teams worldwide",
+		"items": [
+			{
+				"quote": "Exceptional developer who consistently delivers beyond expectations. The attention to detail and code quality is remarkable.",
+				"name": "Sarah Chen",
+				"role": "CTO",
+				"company": "TechVenture Inc."
+			},
+			{
+				"quote": "Transformed our outdated platform into a modern, scalable solution. Communication was excellent throughout the project.",
+				"name": "Marcus Rivera",
+				"role": "Product Manager",
+				"company": "DataFlow Systems"
+			},
+			{
+				"quote": "The UI/UX work was outstanding. Our user engagement increased by 40% after the redesign.",
+				"name": "Elena Kowalski",
+				"role": "Design Director",
+				"company": "Creative Labs"
+			},
+			{
+				"quote": "Reliable, skilled, and a pleasure to work with. Delivered our API ahead of schedule with comprehensive documentation.",
+				"name": "James Okafor",
+				"role": "Engineering Lead",
+				"company": "FinServe Global"
+			}
+		]
+	},
+	"blog_preview": {
+		"title": "Latest Insights",
+		"subtitle": "Thoughts on development, design, and technology",
+		"read_more": "Read More",
+		"view_all": "View All Articles",
+		"items": [
+			{
+				"title": "Building Performant React Apps in 2026",
+				"excerpt": "Exploring the latest patterns and tools for creating blazing-fast React applications with modern best practices.",
+				"category": "Development",
+				"date": "Mar 15, 2026",
+				"readTime": "8 min read"
+			},
+			{
+				"title": "The Future of AI-Powered UX",
+				"excerpt": "How artificial intelligence is reshaping user experience design and what developers need to know.",
+				"category": "Design",
+				"date": "Mar 8, 2026",
+				"readTime": "6 min read"
+			},
+			{
+				"title": "Cloud Architecture Patterns That Scale",
+				"excerpt": "Practical lessons from building distributed systems that handle millions of requests.",
+				"category": "Architecture",
+				"date": "Feb 28, 2026",
+				"readTime": "10 min read"
+			}
+		]
+	},
+	"cta": {
+		"title": "Let's Build Something Amazing Together",
+		"description": "Have a project in mind? I'd love to hear about it. Let's discuss how we can bring your vision to life.",
+		"button": "Start a Conversation"
+	},
+	"about_page": {
+		"title": "About Me",
+		"subtitle": "The story behind the code",
+		"bio": [
+			"I'm a passionate full-stack developer with over 8 years of experience crafting digital experiences that matter. My journey in software development started with a curiosity about how things work and evolved into a career dedicated to building elegant solutions to complex problems.",
+			"I specialise in React, TypeScript, C#, and cloud technologies, bringing a unique blend of front-end creativity and back-end robustness to every project. I believe that great software is not just about functionality — it's about creating experiences that delight users.",
+			"When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, or sharing knowledge through blog posts and community talks."
+		],
+		"philosophy": {
+			"title": "My Philosophy",
+			"items": [
+				{
+					"title": "User First",
+					"description": "Every line of code serves the end user. I design and build with empathy and accessibility in mind."
+				},
+				{
+					"title": "Quality Over Speed",
+					"description": "Clean, maintainable code that stands the test of time. No shortcuts that create technical debt."
+				},
+				{
+					"title": "Never Stop Learning",
+					"description": "Technology evolves fast. I dedicate time each week to learning new tools, patterns, and paradigms."
+				}
+			]
+		},
+		"timeline": {
+			"title": "My Journey",
+			"items": [
+				{ "year": "2018", "title": "Started Coding", "description": "Wrote my first line of code and fell in love with building things." },
+				{ "year": "2019", "title": "Computer Science Degree", "description": "Graduated with honours in Computer Science." },
+				{ "year": "2020", "title": "Junior Developer", "description": "Joined a startup as a junior developer, building web applications." },
+				{ "year": "2021", "title": "Full-Stack Role", "description": "Promoted to full-stack developer, leading feature development." },
+				{ "year": "2023", "title": "Senior Developer", "description": "Took on senior role, mentoring juniors and architecting solutions." },
+				{ "year": "2025", "title": "Independent Consultant", "description": "Launched independent practice, working with global clients." },
+				{ "year": "2026", "title": "DevCraft Studio", "description": "Founded DevCraft Studio to deliver premium digital experiences." }
+			]
+		},
+		"download_cv": "Download CV"
+	},
+	"contact_page": {
+		"title": "Get In Touch",
+		"subtitle": "Let's discuss your next project",
+		"info": {
+			"email": "hello@devcraft.studio",
+			"phone": "+1 (555) 123-4567",
+			"location": "Available Worldwide",
+			"availability": "Available for Freelance"
+		},
+		"form": {
+			"name": "Your Name",
+			"email": "Your Email",
+			"subject": "Subject",
+			"message": "Your Message",
+			"submit": "Send Message",
+			"sending": "Sending...",
+			"success": "Message sent successfully! I'll get back to you soon.",
+			"error": "Something went wrong. Please try again."
+		}
+	},
+	"footer": {
+		"tagline": "Building Digital Experiences",
+		"quick_links": "Quick Links",
+		"connect": "Connect",
+		"copyright": "© 2026 DevCraft Studio. All rights reserved."
+	}
+}

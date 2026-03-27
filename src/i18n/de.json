@@ -1,0 +1,246 @@
+{
+	"nav": {
+		"home": "Startseite",
+		"about": "Über mich",
+		"projects": "Projekte",
+		"contact": "Kontakt",
+		"blog": "Blog",
+		"resume": "Lebenslauf"
+	},
+	"hero": {
+		"greeting": "Hallo, ich bin",
+		"name": "DevCraft Studio",
+		"roles": ["Web-Apps", "Mobile Apps", "APIs", "Cloud-Lösungen", "UI-Designs"],
+		"subtitle": "Full-Stack-Entwickler & UI-Designer",
+		"description": "Ich gestalte schöne, leistungsstarke digitale Erlebnisse, die Ideen zum Leben erwecken. Vom Konzept bis zum Deployment entwickle ich Software, die einen Unterschied macht.",
+		"cta_work": "Meine Arbeit ansehen",
+		"cta_contact": "Kontakt aufnehmen"
+	},
+	"about_brief": {
+		"title": "Über mich",
+		"subtitle": "Leidenschaft für außergewöhnliche digitale Erlebnisse",
+		"description": "Ich bin ein Full-Stack-Entwickler mit einem ausgeprägten Sinn für Design und einer Leidenschaft für die Entwicklung von Anwendungen, die nicht nur funktional, sondern auch eine Freude in der Nutzung sind. Mit Expertise in Front-End, Back-End und Cloud-Technologien liefere ich ganzheitliche Lösungen.",
+		"stats": {
+			"experience": "Jahre Erfahrung",
+			"projects": "Abgeschlossene Projekte",
+			"clients": "Zufriedene Kunden",
+			"technologies": "Technologien"
+		},
+		"learn_more": "Mehr über mich erfahren"
+	},
+	"services": {
+		"title": "Was ich mache",
+		"subtitle": "Ideen in digitale Realität verwandeln",
+		"items": {
+			"web": {
+				"title": "Webentwicklung",
+				"description": "Moderne, responsive Webanwendungen, entwickelt mit React, TypeScript und innovativen Frameworks."
+			},
+			"mobile": {
+				"title": "Mobile Apps",
+				"description": "Plattformübergreifende mobile Anwendungen mit nativer Leistung und ansprechendem UX."
+			},
+			"design": {
+				"title": "UI/UX-Design",
+				"description": "Intuitive, barrierefreie Oberflächen, gestaltet mit einem nutzerzentrierten Ansatz und pixelgenauer Detailgenauigkeit."
+			},
+			"cloud": {
+				"title": "Cloud & DevOps",
+				"description": "Skalierbare Cloud-Infrastruktur auf AWS und Azure mit automatisierten CI/CD-Pipelines."
+			},
+			"api": {
+				"title": "API-Entwicklung",
+				"description": "RESTful- und GraphQL-APIs, entwickelt für Leistung, Sicherheit und Entwicklererfahrung."
+			},
+			"ai": {
+				"title": "KI-Integration",
+				"description": "Intelligente Funktionen, angetrieben durch maschinelles Lernen und natürliche Sprachverarbeitung."
+			}
+		}
+	},
+	"projects": {
+		"title": "Ausgewählte Projekte",
+		"subtitle": "Eine Auswahl meiner aktuellen Arbeiten",
+		"filters": {
+			"all": "Alle",
+			"web": "Web",
+			"mobile": "Mobil",
+			"design": "Design",
+			"api": "API"
+		},
+		"view_details": "Details ansehen",
+		"view_all": "Alle Projekte ansehen",
+		"items": {
+			"ecommerce": {
+				"title": "E-Commerce-Plattform",
+				"description": "Eine vollständige E-Commerce-Lösung mit Echtzeit-Bestandsverwaltung, Zahlungsabwicklung und Admin-Dashboard.",
+				"category": "web"
+			},
+			"fitness": {
+				"title": "Fitness-Tracker-App",
+				"description": "Plattformübergreifende mobile App mit Trainings-Tracking, Ernährungsprotokoll und sozialen Funktionen.",
+				"category": "mobile"
+			},
+			"analytics": {
+				"title": "Analyse-Dashboard",
+				"description": "Echtzeit-Datenvisualisierungsplattform mit interaktiven Diagrammen und individuellem Berichtsgenerator.",
+				"category": "web"
+			},
+			"banking": {
+				"title": "Banking-API-Suite",
+				"description": "Sicheres Finanz-API-Ökosystem mit OAuth2, Ratenbegrenzung und umfassender Dokumentation.",
+				"category": "api"
+			},
+			"travel": {
+				"title": "Reisebuchungs-UI",
+				"description": "Preisgekrönte Reisebuchungsoberfläche mit eindrucksvollen Bildern und nahtlosem Buchungsablauf.",
+				"category": "design"
+			},
+			"saas": {
+				"title": "SaaS-Management-Tool",
+				"description": "Multi-Tenant-SaaS-Plattform für Projektmanagement mit Echtzeit-Zusammenarbeit.",
+				"category": "web"
+			}
+		}
+	},
+	"skills": {
+		"title": "Fähigkeiten & Technologien",
+		"subtitle": "Mein technisches Werkzeugset",
+		"categories": {
+			"frontend": "Frontend",
+			"backend": "Backend",
+			"database": "Datenbank",
+			"cloud": "Cloud & DevOps",
+			"tools": "Werkzeuge & Design"
+		}
+	},
+	"testimonials": {
+		"title": "Was Kunden sagen",
+		"subtitle": "Vertrauen von Teams weltweit",
+		"items": [
+			{
+				"quote": "Ein außergewöhnlicher Entwickler, der stets über die Erwartungen hinaus liefert. Die Liebe zum Detail und die Codequalität sind bemerkenswert.",
+				"name": "Sarah Chen",
+				"role": "CTO",
+				"company": "TechVenture Inc."
+			},
+			{
+				"quote": "Hat unsere veraltete Plattform in eine moderne, skalierbare Lösung verwandelt. Die Kommunikation war während des gesamten Projekts hervorragend.",
+				"name": "Marcus Rivera",
+				"role": "Produktmanager",
+				"company": "DataFlow Systems"
+			},
+			{
+				"quote": "Die UI/UX-Arbeit war herausragend. Unser Nutzerengagement stieg nach dem Redesign um 40%.",
+				"name": "Elena Kowalski",
+				"role": "Design-Direktorin",
+				"company": "Creative Labs"
+			},
+			{
+				"quote": "Zuverlässig, kompetent und eine Freude in der Zusammenarbeit. Hat unsere API vor dem Zeitplan mit umfassender Dokumentation geliefert.",
+				"name": "James Okafor",
+				"role": "Leiter der Entwicklung",
+				"company": "FinServe Global"
+			}
+		]
+	},
+	"blog_preview": {
+		"title": "Neueste Einblicke",
+		"subtitle": "Gedanken zu Entwicklung, Design und Technologie",
+		"read_more": "Weiterlesen",
+		"view_all": "Alle Artikel ansehen",
+		"items": [
+			{
+				"title": "Performante React-Apps im Jahr 2026 entwickeln",
+				"excerpt": "Erkundung der neuesten Muster und Werkzeuge zur Erstellung blitzschneller React-Anwendungen mit modernen Best Practices.",
+				"category": "Entwicklung",
+				"date": "Mar 15, 2026",
+				"readTime": "8 Min. Lesezeit"
+			},
+			{
+				"title": "Die Zukunft von KI-gestütztem UX",
+				"excerpt": "Wie künstliche Intelligenz das User-Experience-Design verändert und was Entwickler wissen müssen.",
+				"category": "Design",
+				"date": "Mar 8, 2026",
+				"readTime": "6 Min. Lesezeit"
+			},
+			{
+				"title": "Cloud-Architekturmuster, die skalieren",
+				"excerpt": "Praktische Erfahrungen aus dem Aufbau verteilter Systeme, die Millionen von Anfragen verarbeiten.",
+				"category": "Architektur",
+				"date": "Feb 28, 2026",
+				"readTime": "10 Min. Lesezeit"
+			}
+		]
+	},
+	"cta": {
+		"title": "Lass uns gemeinsam etwas Großartiges schaffen",
+		"description": "Haben Sie ein Projekt im Sinn? Ich würde gerne davon erfahren. Lassen Sie uns besprechen, wie wir Ihre Vision zum Leben erwecken können.",
+		"button": "Gespräch starten"
+	},
+	"about_page": {
+		"title": "Über mich",
+		"subtitle": "Die Geschichte hinter dem Code",
+		"bio": [
+			"Ich bin ein leidenschaftlicher Full-Stack-Entwickler mit über 8 Jahren Erfahrung in der Gestaltung digitaler Erlebnisse, die zählen. Mein Weg in die Softwareentwicklung begann mit einer Neugier darüber, wie Dinge funktionieren, und entwickelte sich zu einer Karriere, die der Entwicklung eleganter Lösungen für komplexe Probleme gewidmet ist.",
+			"Ich bin spezialisiert auf React, TypeScript, C# und Cloud-Technologien und bringe eine einzigartige Mischung aus Front-End-Kreativität und Back-End-Robustheit in jedes Projekt ein. Ich glaube, dass großartige Software nicht nur Funktionalität bedeutet — es geht darum, Erlebnisse zu schaffen, die Nutzer begeistern.",
+			"Wenn ich nicht programmiere, finden Sie mich beim Erkunden neuer Technologien, beim Beitragen zu Open-Source-Projekten oder beim Teilen von Wissen durch Blogbeiträge und Community-Vorträge."
+		],
+		"philosophy": {
+			"title": "Meine Philosophie",
+			"items": [
+				{
+					"title": "Der Nutzer zuerst",
+					"description": "Jede Zeile Code dient dem Endnutzer. Ich entwerfe und entwickle mit Empathie und Barrierefreiheit im Blick."
+				},
+				{
+					"title": "Qualität vor Geschwindigkeit",
+					"description": "Sauberer, wartbarer Code, der den Test der Zeit besteht. Keine Abkürzungen, die technische Schulden erzeugen."
+				},
+				{
+					"title": "Nie aufhören zu lernen",
+					"description": "Technologie entwickelt sich schnell. Ich widme jede Woche Zeit dem Erlernen neuer Werkzeuge, Muster und Paradigmen."
+				}
+			]
+		},
+		"timeline": {
+			"title": "Mein Werdegang",
+			"items": [
+				{ "year": "2018", "title": "Beginn des Programmierens", "description": "Schrieb meine erste Zeile Code und verliebte mich in das Erschaffen." },
+				{ "year": "2019", "title": "Informatik-Studium", "description": "Abschluss mit Auszeichnung in Informatik." },
+				{ "year": "2020", "title": "Junior-Entwickler", "description": "Einstieg bei einem Startup als Junior-Entwickler für Webanwendungen." },
+				{ "year": "2021", "title": "Full-Stack-Rolle", "description": "Beförderung zum Full-Stack-Entwickler mit Leitung der Feature-Entwicklung." },
+				{ "year": "2023", "title": "Senior-Entwickler", "description": "Übernahme der Senior-Rolle, Mentoring von Juniors und Architekturgestaltung." },
+				{ "year": "2025", "title": "Unabhängiger Berater", "description": "Start der unabhängigen Praxis mit weltweiten Kunden." },
+				{ "year": "2026", "title": "DevCraft Studio", "description": "Gründung von DevCraft Studio für erstklassige digitale Erlebnisse." }
+			]
+		},
+		"download_cv": "Lebenslauf herunterladen"
+	},
+	"contact_page": {
+		"title": "Kontakt aufnehmen",
+		"subtitle": "Lassen Sie uns Ihr nächstes Projekt besprechen",
+		"info": {
+			"email": "hello@devcraft.studio",
+			"phone": "+1 (555) 123-4567",
+			"location": "Weltweit verfügbar",
+			"availability": "Verfügbar für Freelance"
+		},
+		"form": {
+			"name": "Ihr Name",
+			"email": "Ihre E-Mail",
+			"subject": "Betreff",
+			"message": "Ihre Nachricht",
+			"submit": "Nachricht senden",
+			"sending": "Wird gesendet...",
+			"success": "Nachricht erfolgreich gesendet! Ich melde mich bald bei Ihnen.",
+			"error": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut."
+		}
+	},
+	"footer": {
+		"tagline": "Digitale Erlebnisse gestalten",
+		"quick_links": "Schnellzugriff",
+		"connect": "Verbinden",
+		"copyright": "© 2026 DevCraft Studio. Alle Rechte vorbehalten."
+	}
+}

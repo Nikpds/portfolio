@@ -1,0 +1,246 @@
+{
+	"nav": {
+		"home": "Inicio",
+		"about": "Acerca de",
+		"projects": "Proyectos",
+		"contact": "Contacto",
+		"blog": "Blog",
+		"resume": "Currículum"
+	},
+	"hero": {
+		"greeting": "Hola, soy",
+		"name": "DevCraft Studio",
+		"roles": ["Aplicaciones Web", "Aplicaciones Móviles", "APIs", "Soluciones Cloud", "Diseños UI"],
+		"subtitle": "Desarrollador Full-Stack & Diseñador UI",
+		"description": "Creo experiencias digitales hermosas y de alto rendimiento que dan vida a las ideas. Desde el concepto hasta el despliegue, construyo software que marca la diferencia.",
+		"cta_work": "Ver Mi Trabajo",
+		"cta_contact": "Contáctame"
+	},
+	"about_brief": {
+		"title": "Sobre Mí",
+		"subtitle": "Apasionado por crear experiencias digitales excepcionales",
+		"description": "Soy un desarrollador full-stack con un agudo sentido del diseño y una pasión por construir aplicaciones que no solo son funcionales sino también un placer de usar. Con experiencia en front-end, back-end y tecnologías cloud, ofrezco soluciones integrales.",
+		"stats": {
+			"experience": "Años de Experiencia",
+			"projects": "Proyectos Completados",
+			"clients": "Clientes Satisfechos",
+			"technologies": "Tecnologías"
+		},
+		"learn_more": "Conoce Más Sobre Mí"
+	},
+	"services": {
+		"title": "Lo Que Hago",
+		"subtitle": "Transformando ideas en realidad digital",
+		"items": {
+			"web": {
+				"title": "Desarrollo Web",
+				"description": "Aplicaciones web modernas y responsive construidas con React, TypeScript y frameworks de vanguardia."
+			},
+			"mobile": {
+				"title": "Aplicaciones Móviles",
+				"description": "Aplicaciones móviles multiplataforma que ofrecen rendimiento nativo y una experiencia de usuario hermosa."
+			},
+			"design": {
+				"title": "Diseño UI/UX",
+				"description": "Interfaces intuitivas y accesibles diseñadas con un enfoque centrado en el usuario y atención al detalle a nivel de píxel."
+			},
+			"cloud": {
+				"title": "Cloud & DevOps",
+				"description": "Infraestructura cloud escalable en AWS y Azure con pipelines CI/CD automatizados."
+			},
+			"api": {
+				"title": "Desarrollo de API",
+				"description": "APIs RESTful y GraphQL construidas para rendimiento, seguridad y experiencia del desarrollador."
+			},
+			"ai": {
+				"title": "Integración de IA",
+				"description": "Funcionalidades inteligentes impulsadas por aprendizaje automático y procesamiento de lenguaje natural."
+			}
+		}
+	},
+	"projects": {
+		"title": "Proyectos Destacados",
+		"subtitle": "Una selección de mi trabajo reciente",
+		"filters": {
+			"all": "Todos",
+			"web": "Web",
+			"mobile": "Móvil",
+			"design": "Diseño",
+			"api": "API"
+		},
+		"view_details": "Ver Detalles",
+		"view_all": "Ver Todos los Proyectos",
+		"items": {
+			"ecommerce": {
+				"title": "Plataforma de Comercio Electrónico",
+				"description": "Una solución completa de comercio electrónico con inventario en tiempo real, procesamiento de pagos y panel de administración.",
+				"category": "web"
+			},
+			"fitness": {
+				"title": "Aplicación de Fitness",
+				"description": "Aplicación móvil multiplataforma con seguimiento de entrenamientos, registro de nutrición y funciones sociales.",
+				"category": "mobile"
+			},
+			"analytics": {
+				"title": "Panel de Analítica",
+				"description": "Plataforma de visualización de datos en tiempo real con gráficos interactivos y generador de informes personalizado.",
+				"category": "web"
+			},
+			"banking": {
+				"title": "Suite de APIs Bancarias",
+				"description": "Ecosistema seguro de APIs financieras con OAuth2, limitación de tasa y documentación completa.",
+				"category": "api"
+			},
+			"travel": {
+				"title": "UI de Reservas de Viaje",
+				"description": "Interfaz galardonada de reservas de viaje con imágenes inmersivas y flujo de reserva fluido.",
+				"category": "design"
+			},
+			"saas": {
+				"title": "Herramienta de Gestión SaaS",
+				"description": "Plataforma SaaS multi-tenant para gestión de proyectos con colaboración en tiempo real.",
+				"category": "web"
+			}
+		}
+	},
+	"skills": {
+		"title": "Habilidades y Tecnologías",
+		"subtitle": "Mi caja de herramientas técnica",
+		"categories": {
+			"frontend": "Frontend",
+			"backend": "Backend",
+			"database": "Base de Datos",
+			"cloud": "Cloud & DevOps",
+			"tools": "Herramientas & Diseño"
+		}
+	},
+	"testimonials": {
+		"title": "Lo Que Dicen los Clientes",
+		"subtitle": "Confianza de equipos en todo el mundo",
+		"items": [
+			{
+				"quote": "Un desarrollador excepcional que constantemente supera las expectativas. La atención al detalle y la calidad del código son notables.",
+				"name": "Sarah Chen",
+				"role": "CTO",
+				"company": "TechVenture Inc."
+			},
+			{
+				"quote": "Transformó nuestra plataforma obsoleta en una solución moderna y escalable. La comunicación fue excelente durante todo el proyecto.",
+				"name": "Marcus Rivera",
+				"role": "Gerente de Producto",
+				"company": "DataFlow Systems"
+			},
+			{
+				"quote": "El trabajo de UI/UX fue sobresaliente. La participación de nuestros usuarios aumentó un 40% después del rediseño.",
+				"name": "Elena Kowalski",
+				"role": "Directora de Diseño",
+				"company": "Creative Labs"
+			},
+			{
+				"quote": "Confiable, hábil y un placer trabajar con él. Entregó nuestra API antes de lo previsto con documentación completa.",
+				"name": "James Okafor",
+				"role": "Líder de Ingeniería",
+				"company": "FinServe Global"
+			}
+		]
+	},
+	"blog_preview": {
+		"title": "Últimas Publicaciones",
+		"subtitle": "Reflexiones sobre desarrollo, diseño y tecnología",
+		"read_more": "Leer Más",
+		"view_all": "Ver Todos los Artículos",
+		"items": [
+			{
+				"title": "Creando Aplicaciones React de Alto Rendimiento en 2026",
+				"excerpt": "Explorando los últimos patrones y herramientas para crear aplicaciones React ultrarrápidas con las mejores prácticas modernas.",
+				"category": "Desarrollo",
+				"date": "Mar 15, 2026",
+				"readTime": "8 min de lectura"
+			},
+			{
+				"title": "El Futuro del UX Impulsado por IA",
+				"excerpt": "Cómo la inteligencia artificial está transformando el diseño de experiencia de usuario y lo que los desarrolladores necesitan saber.",
+				"category": "Diseño",
+				"date": "Mar 8, 2026",
+				"readTime": "6 min de lectura"
+			},
+			{
+				"title": "Patrones de Arquitectura Cloud que Escalan",
+				"excerpt": "Lecciones prácticas de la construcción de sistemas distribuidos que manejan millones de solicitudes.",
+				"category": "Arquitectura",
+				"date": "Feb 28, 2026",
+				"readTime": "10 min de lectura"
+			}
+		]
+	},
+	"cta": {
+		"title": "Construyamos Algo Increíble Juntos",
+		"description": "¿Tienes un proyecto en mente? Me encantaría saber más. Hablemos de cómo podemos hacer realidad tu visión.",
+		"button": "Iniciar una Conversación"
+	},
+	"about_page": {
+		"title": "Sobre Mí",
+		"subtitle": "La historia detrás del código",
+		"bio": [
+			"Soy un desarrollador full-stack apasionado con más de 8 años de experiencia creando experiencias digitales que importan. Mi camino en el desarrollo de software comenzó con una curiosidad sobre cómo funcionan las cosas y evolucionó hacia una carrera dedicada a construir soluciones elegantes para problemas complejos.",
+			"Me especializo en React, TypeScript, C# y tecnologías cloud, aportando una mezcla única de creatividad front-end y solidez back-end a cada proyecto. Creo que el gran software no se trata solo de funcionalidad — se trata de crear experiencias que deleiten a los usuarios.",
+			"Cuando no estoy programando, me encontrarás explorando nuevas tecnologías, contribuyendo a proyectos de código abierto o compartiendo conocimientos a través de publicaciones de blog y charlas comunitarias."
+		],
+		"philosophy": {
+			"title": "Mi Filosofía",
+			"items": [
+				{
+					"title": "El Usuario Primero",
+					"description": "Cada línea de código sirve al usuario final. Diseño y construyo con empatía y accesibilidad en mente."
+				},
+				{
+					"title": "Calidad Sobre Velocidad",
+					"description": "Código limpio y mantenible que resiste la prueba del tiempo. Sin atajos que generen deuda técnica."
+				},
+				{
+					"title": "Nunca Dejar de Aprender",
+					"description": "La tecnología evoluciona rápido. Dedico tiempo cada semana a aprender nuevas herramientas, patrones y paradigmas."
+				}
+			]
+		},
+		"timeline": {
+			"title": "Mi Trayectoria",
+			"items": [
+				{ "year": "2018", "title": "Empecé a Programar", "description": "Escribí mi primera línea de código y me enamoré de crear cosas." },
+				{ "year": "2019", "title": "Licenciatura en Informática", "description": "Me gradué con honores en Informática." },
+				{ "year": "2020", "title": "Desarrollador Junior", "description": "Me uní a una startup como desarrollador junior, construyendo aplicaciones web." },
+				{ "year": "2021", "title": "Rol Full-Stack", "description": "Ascendido a desarrollador full-stack, liderando el desarrollo de funcionalidades." },
+				{ "year": "2023", "title": "Desarrollador Senior", "description": "Asumí un rol senior, mentorizando juniors y diseñando arquitecturas de soluciones." },
+				{ "year": "2025", "title": "Consultor Independiente", "description": "Lancé mi práctica independiente, trabajando con clientes globales." },
+				{ "year": "2026", "title": "DevCraft Studio", "description": "Fundé DevCraft Studio para ofrecer experiencias digitales premium." }
+			]
+		},
+		"download_cv": "Descargar CV"
+	},
+	"contact_page": {
+		"title": "Contáctame",
+		"subtitle": "Hablemos de tu próximo proyecto",
+		"info": {
+			"email": "hello@devcraft.studio",
+			"phone": "+1 (555) 123-4567",
+			"location": "Disponible a Nivel Mundial",
+			"availability": "Disponible para Freelance"
+		},
+		"form": {
+			"name": "Tu Nombre",
+			"email": "Tu Email",
+			"subject": "Asunto",
+			"message": "Tu Mensaje",
+			"submit": "Enviar Mensaje",
+			"sending": "Enviando...",
+			"success": "¡Mensaje enviado con éxito! Me pondré en contacto pronto.",
+			"error": "Algo salió mal. Por favor, inténtalo de nuevo."
+		}
+	},
+	"footer": {
+		"tagline": "Creando Experiencias Digitales",
+		"quick_links": "Enlaces Rápidos",
+		"connect": "Conectar",
+		"copyright": "© 2026 DevCraft Studio. Todos los derechos reservados."
+	}
+}
